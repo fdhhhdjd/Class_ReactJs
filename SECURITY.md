@@ -6,7 +6,7 @@
 Nếu bạn phát hiện bất kỳ lỗ hổng bảo mật nào trong dự án, vui lòng gửi báo cáo về cho chúng tôi. Chúng tôi đánh giá cao sự đóng góp của bạn và sẽ làm việc cùng bạn để giải quyết vấn đề một cách an toàn và nhanh chóng. Vui lòng liên hệ với chúng tôi theo các phương thức sau:
 
 - Email: nguyentientai10@gmail.com
-- Cá nhân: https://profile-forme.cf
+- Cá nhân: https://codewebkhongkho.com
 
 Vui lòng không tiết lộ thông tin về lỗ hổng bảo mật cho bất kỳ ai khác trước khi chúng tôi có cơ hội khắc phục vấn đề.
 
@@ -35,7 +35,7 @@ Bản quyền © [2023] [Web Blog Developer], cảm ơn bạn !
 If you find any security holes in the project, please report them to us. We appreciate your input and will work with you to resolve the issue safely and quickly. Please contact us by the following methods:
 
 - Email: nguyentientai10@gmail.com
-- Personal: https://profile-forme.cf
+- Personal: https://codewebkhongkho.com
 
 Please do not disclose the vulnerability information to anyone else before we have had a chance to fix the issue.
 
